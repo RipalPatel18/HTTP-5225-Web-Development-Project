@@ -1,1 +1,1 @@
-- Hey! I am learning PHP.
+# Hey! I am learning PHP.
